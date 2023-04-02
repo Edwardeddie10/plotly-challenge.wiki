@@ -1,3 +1,3 @@
 [Home](Home)
-[Jenkis](Jenkis)
+[Jenkins](Jenkins)
 [Gitlab](Gitlab)
